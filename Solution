@@ -1,1 +1,2 @@
-# MSC_Nastran_Solving_Error108
+Sol. The Nastran error was caused by an ID mismatch for the EIGRL load collector (01) in the deck file. 
+Please update the EIGRL METHOD ID to 200 in the FEM, reference ID 200 in the .dat file, and re-run Nastran—this will resolve the issue.
